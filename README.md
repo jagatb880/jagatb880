@@ -1,3 +1,8 @@
+# 💫 Hi 👋, I'm Jagat Bandhu Sahoo
+**A passionate Frontend Developer || Full Stack Developer || Nodejs || AWS || DevOps ||**
+
+Email Me 👉 ✉️ **jagatb880@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
 # 💫 About Me:
 🔭 Currently building scalable enterprise applications, Micro Frontend solutions, and AI-assisted development tools<br><br>🌱 Continuously exploring AI-driven automation, cloud-native architectures, and modern application modernization strategies<br><br>👯 Open to collaborating on Angular, Node.js, NestJS, Micro Frontend, and enterprise architecture projects<br><br>💡 Passionate about performance optimization, application modernization, and engineering productivity improvements<br><br>💬 Ask me about Angular, TypeScript, Full Stack Development, Micro Frontends, System Design, AWS, and DevOps<br><br>🏆 Built AI-powered automation solutions that reduced technical analysis effort by ~40% and improved application performance by ~67%<br><br>⚡ Fun fact: I enjoy transforming complex business problems into scalable software solutions while leveraging AI to accelerate development and delivery
 
